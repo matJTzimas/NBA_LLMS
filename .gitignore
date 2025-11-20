@@ -1,0 +1,3 @@
+.env
+nba_chatbot_v1/text_embedding_3_large_vector_db/
+.DS_Store
